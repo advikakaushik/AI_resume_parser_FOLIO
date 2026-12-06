@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Interactive Resume & Portfolio Assistant
 
 A generic, LLM-powered web app: upload any candidate's resume PDF, and it
@@ -122,3 +123,6 @@ output — the previous iteration of this project got debugged exactly that way.
   chunking + retrieval if profiles got much larger.
 - No auth — anyone with the URL can upload and chat. Out of scope per the
   project brief.
+=======
+# AI_resume_parser_FOLIO
+>>>>>>> bf95bf3a8bd49c90b63e882fb72fbab6d83a014f
